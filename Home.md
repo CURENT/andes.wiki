@@ -1,3 +1,6 @@
+| NOTE: The Wiki page may not be up to date. Visit the [documentation](andes.readthedocs.io) for the latest info. |
+| --- |
+
 ANDES is a Python-based free software package for power system
 simulation, control and analysis. It establishes a unique **hybrid
 symbolic-numeric framework** for modeling differential algebraic
@@ -23,5 +26,3 @@ ANDES is currently under active development.
   - Report issues: [GitHub Issues
     page](https://github.com/cuihantao/andes/issues).
 
-| NOTE: The Wiki page may not be up to date. Visit the documentation for the latest help. |
-| --- |
