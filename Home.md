@@ -1,4 +1,4 @@
-| NOTE: The Wiki page may not be up to date. Visit the [documentation](andes.readthedocs.io) for the latest info. |
+| NOTE: The Wiki page may not be up to date. Visit the [documentation](https://andes.readthedocs.io) for the latest info. |
 | --- |
 
 ANDES is a Python-based free software package for power system
