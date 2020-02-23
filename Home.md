@@ -22,3 +22,6 @@ ANDES is currently under active development.
   - Documentation: [andes.readthedocs.io](https://andes.readthedocs.io).
   - Report issues: [GitHub Issues
     page](https://github.com/cuihantao/andes/issues).
+
+| NOTE: The Wiki page may not be up to date. Visit the documentation for the latest help. |
+| --- |
