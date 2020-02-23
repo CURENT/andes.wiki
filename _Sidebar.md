@@ -20,4 +20,4 @@
 
 ---
 
-[Release Notes] (release-notes.md)
+[Release Notes](release-notes.md)
