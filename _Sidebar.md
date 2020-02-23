@@ -1,12 +1,12 @@
-[Home](Home.md)
+[Home](Home)
 
 ---
 
-[Install](install.md)
+[Install](install)
 
-[Tutorial](tutorial.md)
+[Tutorial](tutorial)
 
-[Formats](formats.md)
+[Formats](formats)
 
 ---
 
