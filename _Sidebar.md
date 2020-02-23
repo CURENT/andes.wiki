@@ -10,14 +10,12 @@
 
 ---
 
-[Modeling](modeling.md)
+[Modeling](modeling)
 
-[Cases](cases.md)
+[Cases](cases)
 
-[Model References](modelref.md)
-
-[Misc](misc.md)
+[Misc](misc)
 
 ---
 
-[Release Notes](release-notes.md)
+[Release Notes](release-notes)
